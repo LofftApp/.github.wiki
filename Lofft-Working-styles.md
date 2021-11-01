@@ -1,6 +1,6 @@
 💡 This page documents the development process engineers should follow at your company. Helpful for getting new employees up to speed.
 
-The MyWG working practices are here and repeated within the GitHub Wiki. The process works on two cycles, the development cycle and the issue cycle. The development cycle is issue focused, allowing engineers to work on functions, enhancements and bug fixes. 
+The Lofft working practices are here and repeated within the GitHub Wiki. The process works on two cycles, the development cycle and the issue cycle. The development cycle is issue focused, allowing engineers to work on functions, enhancements and bug fixes. 
 
 The Issue cycle is the location where issues can be raised, this could be bugs as well as development ideas. When raising new issues, please follow the issue cycle guide.
 
@@ -9,7 +9,7 @@ The Issue cycle is the location where issues can be raised, this could be bugs a
 
 ## Working styles
 
-MyWG operates within a closed loop system of development. The system starts with the creation of an Issues and ends with the closing of the issue, this would normally have a pull request associated with it. 
+Lofft operates within a closed loop system of development. The system starts with the creation of an Issues and ends with the closing of the issue, this would normally have a pull request associated with it. 
 
 ### Issue Creation
 
