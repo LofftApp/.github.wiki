@@ -4,12 +4,12 @@ The Lofft working practices are here and repeated within the GitHub Wiki. The pr
 
 The Issue cycle is the location where issues can be raised, this could be bugs as well as development ideas. When raising new issues, please follow the issue cycle guide.
 
-- 🪛 [Development Cycle](https://github.com/MyWg/mywg-web-client/wiki/Development-Cycle)
-- 💬 [Issues Cycle](https://github.com/MyWg/mywg-web-client/wiki/Issue-Cycle)
+- 🪛 [Development Cycle](https://github.com/LofftApp/.github/wiki/Development-Cycle)
+- 💬 [Issues Cycle](https://github.com/LofftApp/.github/wiki/Issue-Cycle)
 
 ## Working styles
 
-Lofft operates within a closed loop system of development. The system starts with the creation of an Issues and ends with the closing of the issue, this would normally have a pull request associated with it. 
+Lofft operates within a closed loop system of development. The system starts with the creation of an issue and ends with the closing of the issue, this would normally have a pull request associated with it. 
 
 ### Issue Creation
 
