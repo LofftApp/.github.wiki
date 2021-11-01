@@ -27,7 +27,7 @@ The development team will review the issue, decide how it can be incorporated in
 
 The issue arrives with the development team either directly from `issue review` or from the `design team`. Once the issue is received, it will join the morning stand-up and be assigned to a milestone. During the development phase the feature will be open for review, this process should see a back and forth between designers and development until the feature is closed. 
 
-During this section, standard procedures associated with the [Development cycle ](https://www.notion.so/Development-cycle-73cf6cf259454edbadbcdc134bfd5883) must be followed. 
+During this section, standard procedures associated with the [Development cycle ](https://github.com/LofftApp/.github/wiki/Development-Cycle) must be followed. 
 
 ### Review
 
