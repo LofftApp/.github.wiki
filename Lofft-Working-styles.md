@@ -13,7 +13,7 @@ Lofft operates within a closed loop system of development. The system starts wit
 
 ### Issue Creation
 
-An issue is created following the process laid out within [Issue Cycle](https://www.notion.so/Issue-Cycle-00120ea004cd44edb487d02a4183faf4), once the issue has been created it moves onto review.
+An issue is created following the process laid out within [Issue Cycle](https://github.com/LofftApp/.github/wiki/Issue-Cycle), once the issue has been created it moves onto review.
 
 ### Issue Review
 
@@ -21,11 +21,11 @@ All new issues are reviewed during a stand-up, establishing conversation between
 
 ### Design Team
 
-The development team will review the issue, decide how it can be incorporated into the platforms design standards, any challenges that it could face or if there is a feature already in the design cycle. 
+The development team will review the issue, decide how it can be incorporated into the platform's design standards, any challenges that it could face or if there is a feature already in the design cycle. 
 
 ### Development Team
 
-The issue arrives with the development team either directly from `issue review` or from the `design team` . Once the issue is received, it will join the morning stand-up and be assigned to a milestone. During the development phase the the feature will be open for review, this process should see a back and forth between designers and development until the feature is closed. 
+The issue arrives with the development team either directly from `issue review` or from the `design team`. Once the issue is received, it will join the morning stand-up and be assigned to a milestone. During the development phase the feature will be open for review, this process should see a back and forth between designers and development until the feature is closed. 
 
 During this section, standard procedures associated with the [Development cycle ](https://www.notion.so/Development-cycle-73cf6cf259454edbadbcdc134bfd5883) must be followed. 
 
